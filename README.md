@@ -64,7 +64,7 @@
 
 ## 📸 Screenshots
 
-> 📷 Real screenshots coming soon — they will be added here. No fake or placeholder images.
+<div align="center">  <table align="center">   <tr>     <td align="center"><img src="screenshots/home.jpg" width="240" alt="Home"><br><b>Home</b></td>     <td align="center"><img src="screenshots/search.jpg" width="240" alt="Search"><br><b>Search</b></td>     <td align="center"><img src="screenshots/player.jpg" width="240" alt="Player"><br><b>Player</b></td>   </tr>   <tr>     <td align="center"><img src="screenshots/library.jpg" width="240" alt="Library"><br><b>Library</b></td>     <td align="center"><img src="screenshots/settings.jpg" width="240" alt="Settings"><br><b>Settings</b></td>     <td></td>   </tr> </table>  </div>
 
 ## 📥 Install
 
