@@ -9,7 +9,7 @@
 **Bangla, Bollywood, English and all types of music — full songs, real thumbnails, no ads.**
 
 ![Android](https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white)
-![Version](https://img.shields.io/badge/Version-v7.15-8A2BE2?style=for-the-badge)
+![Version](https://img.shields.io/badge/Version-v7.22-8A2BE2?style=for-the-badge)
 ![No Ads](https://img.shields.io/badge/No_Ads-100%25-1DB954?style=for-the-badge)
 ![YouTube Only](https://img.shields.io/badge/YouTube-Only-FF0000?style=for-the-badge&logo=youtube&logoColor=white)
 ![Made in Bangladesh](https://img.shields.io/badge/Made_in-Bangladesh-006A4E?style=for-the-badge)
@@ -318,13 +318,20 @@ This roadmap is intentionally honest — **no release dates and no promised feat
 
 ## 🕘 Changelog and Version History
 
-**Latest: v7.15** — Close/stop button on the mini player; new equalizer logo.
+**Latest: v7.22** — Direct update notification; clean, smooth player slide.
 
 <details>
-<summary><b>📜 Tap to expand — v6.0 to v7.15</b></summary>
+<summary><b>📜 Tap to expand — v6.0 to v7.22</b></summary>
 
 <br>
 
+- **v7.22** — Direct update notification; clean, smooth player slide
+- **v7.21** — Smooth player slide / morph animation
+- **v7.20** — Instant video playback
+- **v7.19** — Double-sound fix for video and audio
+- **v7.18** — Video start fix; custom controls for all video
+- **v7.17** — Video pill on artwork with custom controls
+- **v7.16** — Channel profiles, follow channels and channel playlists
 - **v7.15** — Close/stop button on the mini player; new equalizer logo
 - **v7.14** — Bottom navigation
 - **v7.13** — Status bar always visible; menu improvements; equalizer
@@ -380,3 +387,5 @@ Made with ❤️ in 🇧🇩 **Bangladesh** by **[Ashraf Hosen Jubaed](https://g
 ⭐ **If you like NoAd Music, please star this repo!** ⭐
 
 </div>
+
+🎧 Made just for fun — a non-funded hobby project.
